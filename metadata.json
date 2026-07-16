@@ -1,0 +1,6 @@
+{
+  "name": "World Cup Smart Stadium Console",
+  "description": "Smart Stadiums & Tournament Operations dashboard for the FIFA World Cup 2026, featuring OpsPulse logistics monitoring and the FanVibe multilingual assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

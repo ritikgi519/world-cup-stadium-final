@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-fifa-charcoal: #110e0d;
+  --color-fifa-chocolate: #1c1512;
+  --color-fifa-mud: #2e231f;
+  --color-fifa-bronze: #8c6a5c;
+  --color-fifa-accent: #e5a93b;
+  --color-fifa-neon-green: #10b981;
+  --color-fifa-neon-red: #ef4444;
+  --color-fifa-neon-yellow: #f59e0b;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-fifa-charcoal);
+  color: #f3f4f6;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbars for a cleaner telemetry aesthetic */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-fifa-charcoal);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-fifa-mud);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-fifa-accent);
+}
+
